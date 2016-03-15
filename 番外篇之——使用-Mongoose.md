@@ -22,7 +22,7 @@ Mongoose 是 MongoDB 数据库的模型工具，为 Node.js 设计，工作于�
 
     var crypto = require('crypto');
     var mongoose = require('mongoose');
-    mongoose.connect('mongodb://localhost/blog');
+    mongoose.connect('mongodb://localhost/blog');// 优化可参考 [#57](https://github.com/nswbmw/N-blog/issues/57)
 
     var userSchema = new mongoose.Schema({
       name: String,
